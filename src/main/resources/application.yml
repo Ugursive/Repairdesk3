@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: repair-workshop
+
+server:
+  port: 8080
+
+repair:
+  sla:
+    normal: 48h
+    urgent: 8h
+  reports:
+    directory: ./reports
